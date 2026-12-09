@@ -1,0 +1,41 @@
+---
+title: "The Scientific Method(s)"
+description: |
+  Is there such a thing as THE scientific method?
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+![Sometimes it is good to start with a question or two...<br> <span>photo by <a href="https://unsplash.com/@jontyson?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Jon Tyson</a> on <a href="https://unsplash.com/s/photos/question?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></span>](photos/jon-tyson-hhq1Lxtuwd8-unsplash.jpg)
+
+## Background Video
+
+### What is evidence-based decision making good for?
+
+What do **YOU** think? Do you see a need for evidence-based decision making? If so, why? And to what extent can we expect science and scientists to help us with this?
+
+As a reflection exercise, please watch Naomi Oreskes' TED talk "Why we should trust scientists" (ca. 20 minutes) to learn more about the **scientific method(s)** and her thoughts on whether this ensures the trustworthiness of science and scientists. 
+
+<iframe width="560" height="515" src="https://www.youtube.com/embed/RxyQNEVOElU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## Required Reading
+
+As discussed in the introductory session, the behavioral sciences are seeing renewed interest in increasing transparency and reproducibility. Read the paper by **Munafò et al. (2017)** (ca. 60 minutes) to learn about some measures that are being carried out in this regard. 
+
+Munafò, M. R., Nosek, B. A., Bishop, D. V. M., Button, K. S., Chambers, C. D., Sert, du, N. P., et al. (2017). A manifesto for reproducible science. *Nature Human Behaviour, 1*, 1–9. [http://doi.org/10.1038/s41562-016-0021](https://github.com/matarui/ebdm/raw/main/docs/literature/Munafo_2017_NHB.pdf)
+
+## Session Slides 
+
+![The scientific method(s)](presentations/EBDM_session1.pdf){width=700px height=500px}
+
+<!-- ### Background readings -->
+<!-- Are you interested in reading more about these topics? These books could be for you...  -->
+
+<!-- Oreskes, N. (2019). *Why trust science?* Princeton: Oxford. Princeton University Press. [https://www.jstor.org/stable/j.ctvfjczxx](https://www.jstor.org/stable/j.ctvfjczxx) -->
+
+<!-- Ritchie, S. (2020). *Science fictions: Exposing fraud, bias, negligence and hype in science*. London: Bodley Head. [https://www.sciencefictions.org](https://www.sciencefictions.org) -->
+
+
+
