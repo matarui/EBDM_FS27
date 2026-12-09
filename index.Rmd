@@ -1,7 +1,7 @@
 ---
 title: "EBDM"
 description: |
-  Welcome to the website for *Evidence-based decision making* FS26 ([11230-01](https://vorlesungsverzeichnis.unibas.ch/de/vorlesungsverzeichnis?id=297994))
+  Welcome to the website for *Evidence-based decision making* FS27 ([11230-01](https://vorlesungsverzeichnis.unibas.ch/de/vorlesungsverzeichnis?id=305259))
   
   Instructors: [Loreen Tisdall](https://loreentisdall.github.io) and [Rui Mata](https://psychologie.unibas.ch/de/personen/rui-mata/about-me/), University of Basel
   
@@ -29,26 +29,24 @@ knitr::opts_chunk$set(echo = FALSE)
 
 # :busstop: Session information
 
-Sessions take place Mondays, 14.15-15.45 in different locations (see table below;  Kolleg. 120 = Kollegienhaus, Hörsaal 120; Kolleg. 118 = Kollegienhaus, Hörsaal 118; Missionsstr. = Missionsstrasse 62a, Seminarraum 00.006).  
+Sessions take place Mondays, 14.15-15.45 at Kollegienhaus, Hörsaal 120.  
 
 ::: l-body
-| # | Date     | Topic                         | Slides | Location | Instructor |
-|---| ---------|-------------------------------|--------| --------| --------|
-| 1 | 16.02.2026 | [Introduction](session1.html) | [pdf](presentations/EBDM_session1.pdf) | Kolleg. 120 | Mata|
-| 2 | 02.03.2026 | [Algorithms: The power of algorithms](session2.html) |  [pdf](presentations/EBDM_session2.pdf)  | Kolleg. 120 | Mata |
-| 3 | 09.03.2026 | [Algorithms: The problems of algorithms](session3.html) | [pdf](presentations/EBDM_session3.pdf)  | Missionsstr. | Mata |
-| 4 | 16.03.2026 | [Consensus: The wisdom of the crowd](session4.html) | [pdf](presentations/EBDM_session4.pdf) | Missionsstr. | Tisdall |
-| 5 | 23.03.2026 | [Consensus: The wisdom of experts](session5.html) | [pdf](presentations/EBDM_session5.pdf) | Missionsstr. | Tisdall |
-| 6 | 30.03.2026 | [Counterfactuals: Experiments](session6.html) | [pdf](presentations/EBDM_session6.pdf)  | Missionsstr. | Mata |
-| 7 | 13.04.2026 | [Counterfactuals: Alternatives to experiments](session7.html) | [pdf](presentations/EBDM_session7.pdf) | Missionsstr. | Mata |
-| 8 | 20.04.2026 | [Synthesis: Overview](session8.html) | [pdf](presentations/EBDM_session8.pdf) | asynchronous | Tisdall |
-| 9 | 27.04.2026 | [Synthesis: Limitations](session9.html) | [pdf](presentations/EBDM_session9.pdf) | Missionsstr. | Tisdall |
-| 10 | 04.05.2026 | [Interventions: A taxonomy](session10.html) | [pdf](presentations/EBDM_session10.pdf)  | Missionsstr. | Mata |
-| 11 | 11.05.2026 | [Interventions: Implementation & Wrap-up](session11.html) | [pdf](presentations/EBDM_session11.pdf) | Missionsstr. | Mata |
-| 12 | 18.05.2026 | [Exam](exam.html) |  | Kolleg. 118 |  |
+| # | Date     | Topic                         | Slides | Instructor |
+|---| ---------|-------------------------------|--------| --------|
+| 1 | 22.02.2027 | [Introduction](session1.html) | [pdf](index.html) | Mata|
+| 2 | 01.03.2027 | [Opinions: The power of formalization](session2.html) |  [pdf](index.html)  | Mata |
+| 3 | 08.03.2027 | [Opinions: The problems of formalization](session3.html) | [pdf](index.html)  | Mata |
+| 4 | 15.03.2027 | [Consensus: The wisdom of the crowd](session4.html) | [pdf](index.html) | Tisdall |
+| 5 | 22.03.2027 | [Consensus: The wisdom of experts](session5.html) | [pdf](index.html) | Tisdall |
+| 6 | 05.04.2027 | [Counterfactuals: Experiments](session6.html) | [pdf](index.html)  | Mata |
+| 7 | 12.04.2027 | [Counterfactuals: Alternatives to experiments](session7.html) | [pdf](index.html) | Mata |
+| 8 | 19.04.2027 | [Synthesis: Overview](session8.html) | [pdf](index.html) | Tisdall |
+| 9 | 26.04.2027 | [Synthesis: Limitations](session9.html) | [pdf](index.html) | Tisdall |
+| 10 | 03.05.2027 | [Interventions: A taxonomy](session10.html) | [pdf](index.html) | Mata |
+| 11 | 10.05.2027 | [Interventions: Implementation & Wrap-up](session11.html) | [pdf](index.html) | Mata |
+| 12 | 24.05.2027 | [Exam](exam.html) |  |  |
 :::
-
-*Note*. Slides will be made available shortly before each session. 
 
 # :books: What is this course about? 
 
@@ -56,25 +54,17 @@ As the name implies, this course is about **evidence-based decision making**. Th
 
 The behavioral sciences, such as psychology and economics, have developed a number of concepts and techniques - a methodological toolbox - designed to transform data into evidence. This course aims to unpack some of these tools and showcase how they can be used in practice. 
 
-The overarching theme of the course is that evidence-based decision making uses the tools of SCIENCE to help us make better, informed decisions. This theme is reflected in the structure of the course: After the first introductory session, the course is divided into modules covering 5 different scientific "methods", specifically, the benefits and limits of formalization (**Algorithms**), the discussion and amalgamation of diverse opinions (**Consensus**), the use of experiments and other methods to infer causality (**Counterfactuals**), the comprehensive and unbiased summary of multiple studies (**Synthesis**), and the implementation of interventions based on the best possible evidence (**Interventions**). 
+The overarching theme of the course is that evidence-based decision making uses the tools of SCIENCE to help us make better, informed decisions. This theme is reflected in the structure of the course: After the first introductory session, the course is divided into modules covering 5 different scientific "methods", specifically, the benefits and limits of formalizing expert opinion (**Opinions**), the discussion and aggregation of diverse opinions (**Consensus**), the use of experiments and other methods to infer causality (**Counterfactuals**), the comprehensive and unbiased summary of multiple studies (**Synthesis**), and the implementation of interventions based on the best possible evidence (**Interventions**). 
 
 # :school_satchel: What can you expect to learn? 
 
-The course will cover broad theoretical principles of evidence-based decision making. The principles will be illustrated with examples, inclduing at least one simple tutorial with example code in [R](https://www.r-project.org), and other recommended exercises designed to facilitate understanding of the underlying concepts.
-
-### By completing the course you can expect to LEARN... 
+### By completing the course you can expect to LEARN about... 
 
 - central concepts in evidence-based decision making
 - general principles of causal inference
-- basic statistical concepts (e.g., aggregation, bias)
 - guidelines for conducting and reporting scientific procedures  
 - a taxonomy of behavioral interventions
 - many practical and positive examples of evidence-based practices
-
-### you will NOT, however, receive training in...
-
-- mathematical analysis
-- advanced programming skills 
 
 # :beginner: How should you use this website? 
 
