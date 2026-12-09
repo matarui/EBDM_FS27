@@ -1,7 +1,7 @@
 ---
-title: "Algorithms"
+title: "Opinions"
 description: |
-  Can algorithms make better decisions than humans?
+  How can formalization improve expert opinion?
 ---
 
 ```{r setup, include=FALSE}

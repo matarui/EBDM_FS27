@@ -1,7 +1,7 @@
 ---
-title: "Algorithms"
+title: "Opinions"
 description: |
-  What are the limits of algorithmic decision-making?
+  What are the limits of formalizing decision-making?
 ---
 
 ```{r setup, include=FALSE}
@@ -20,7 +20,7 @@ Algorithmic decision-making is not without problems...
 
 Please watch Cathy O'Neil's TED talk "The era of blind faith in big data must end" (ca. 14 minutes) to learn more about the dark side of outsorcing our decisions to algorithms. 
 
-The video will serve as a starting point for a discussion on the limits of algorithmic decision-making.  
+The video will serve as a starting point for a discussion on the limits of formalization.  
 
 <iframe width="560" height="515" src="https://www.youtube.com/embed/_2u_eHHzRto" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
