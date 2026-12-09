@@ -1,7 +1,7 @@
 ---
-title: "The Scientific Method(s)"
+title: "Introduction"
 description: |
-  Is there such a thing as THE scientific method?
+  What is evidence-based decision making?
 ---
 
 ```{r setup, include=FALSE}

@@ -54,7 +54,7 @@ As the name implies, this course is about **evidence-based decision making**. Th
 
 The behavioral sciences, such as psychology and economics, have developed a number of concepts and techniques - a methodological toolbox - designed to transform data into evidence. This course aims to unpack some of these tools and showcase how they can be used in practice. 
 
-The overarching theme of the course is that evidence-based decision making uses the tools of SCIENCE to help us make better, informed decisions. This theme is reflected in the structure of the course: After the first introductory session, the course is divided into modules covering 5 different scientific "methods", specifically, the benefits and limits of formalizing expert opinion (**Opinions**), the discussion and aggregation of diverse opinions (**Consensus**), the use of experiments and other methods to infer causality (**Counterfactuals**), the comprehensive and unbiased summary of multiple studies (**Synthesis**), and the implementation of interventions based on the best possible evidence (**Interventions**). 
+The overarching theme of the course is that evidence-based decision making uses the tools of **science** to help us make better, informed decisions. This theme is reflected in the structure of the course: After the first introductory session, the course is divided into modules covering 5 different scientific "methods", specifically, the benefits and limits of formalizing opinion (**Opinions**), the discussion and aggregation of diverse opinions (**Consensus**), the use of experiments and other methods to infer causality (**Counterfactuals**), the comprehensive and unbiased summary of multiple studies (**Synthesis**), and the implementation of interventions based on the best possible evidence (**Interventions**). 
 
 # :school_satchel: What can you expect to learn? 
 
@@ -64,13 +64,11 @@ The overarching theme of the course is that evidence-based decision making uses 
 - general principles of causal inference
 - guidelines for conducting and reporting scientific procedures  
 - a taxonomy of behavioral interventions
-- many practical and positive examples of evidence-based practices
+- positive examples of evidence-based practices
 
 # :beginner: How should you use this website? 
 
-This website is designed to help course participants get an overview of the course and access the course materials. Each session typically includes a background video, some required reading (typically 1 academic paper), and the course slides. Note that course slides may be updated after each session. 
-
-No video recordings of the in-person sessions will be made available. 
+This website is designed to help course participants get an overview of the course and access the course materials. Each session typically includes a background video, some required reading (typically 1 academic paper), and the course slides. Note that course slides are updated after each session. 
 
 # :memo: Exam
 

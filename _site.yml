@@ -12,7 +12,7 @@ navbar:
       href: index.html
     - text: "Sessions"
       menu:
-      - text: "The scientific method(s)"
+      - text: "Introduction"
         href: session1.html
       - text: "Opinions: The power of formalisation"
         href: session2.html
